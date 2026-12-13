@@ -1,0 +1,183 @@
+{
+  "schema": 3,
+  "login": "shikharagrawal17",
+  "account_id": 88874015,
+  "range": {
+    "from": "2021-01-01",
+    "to": "2026-12-12"
+  },
+  "observed_on": "2026-12-12",
+  "collected_with": "gitbonsai 0.7.0",
+  "language_colors": {
+    "Assembly": "#6e4c13",
+    "Batchfile": "#c1f12e",
+    "C": "#555555",
+    "C++": "#f34b7d",
+    "CMake": "#da3434",
+    "CSS": "#663399",
+    "Cython": "#fedf5b",
+    "Dart": "#00b4ab",
+    "Emacs Lisp": "#c065db",
+    "Go Template": "#00add8",
+    "HTML": "#e34c26",
+    "Java": "#b07219",
+    "JavaScript": "#f1e05a",
+    "Jupyter Notebook": "#da5b0b",
+    "Kotlin": "#a97bff",
+    "Makefile": "#427819",
+    "Objective-C": "#438eff",
+    "OpenEdge ABL": "#5ce600",
+    "Perl": "#0298c3",
+    "PowerShell": "#012456",
+    "Procfile": "#3b2f63",
+    "Python": "#3572a5",
+    "Ruby": "#701516",
+    "SCSS": "#c6538c",
+    "Shell": "#89e051",
+    "Solidity": "#aa6746",
+    "Swift": "#f05138",
+    "TeX": "#3d6117",
+    "XSLT": "#eb8ceb"
+  },
+  "days": [
+    {
+      "date": "2021-08-13",
+      "total": 2,
+      "by_language": {}
+    },
+    {
+      "date": "2022-02-06",
+      "total": 5,
+      "by_language": {
+        "HTML": 3,
+        "Python": 2
+      }
+    },
+    {
+      "date": "2022-06-02",
+      "total": 4,
+      "by_language": {
+        "Python": 4
+      }
+    },
+    {
+      "date": "2022-06-09",
+      "total": 1,
+      "by_language": {
+        "Java": 1
+      }
+    },
+    {
+      "date": "2022-06-10",
+      "total": 1,
+      "by_language": {
+        "Java": 1
+      }
+    },
+    {
+      "date": "2022-06-11",
+      "total": 2,
+      "by_language": {
+        "Java": 2
+      }
+    },
+    {
+      "date": "2022-08-11",
+      "total": 1,
+      "by_language": {
+        "C": 1
+      }
+    },
+    {
+      "date": "2023-02-08",
+      "total": 1,
+      "by_language": {
+        "C": 1
+      }
+    },
+    {
+      "date": "2023-03-12",
+      "total": 1,
+      "by_language": {
+        "Jupyter Notebook": 1
+      }
+    },
+    {
+      "date": "2023-03-23",
+      "total": 1,
+      "by_language": {
+        "JavaScript": 1
+      }
+    },
+    {
+      "date": "2023-04-04",
+      "total": 1,
+      "by_language": {
+        "HTML": 1
+      }
+    },
+    {
+      "date": "2026-04-14",
+      "total": 2,
+      "by_language": {
+        "Python": 2
+      }
+    },
+    {
+      "date": "2026-04-17",
+      "total": 8,
+      "by_language": {
+        "C": 1,
+        "Cython": 1,
+        "Python": 6
+      }
+    },
+    {
+      "date": "2026-04-18",
+      "total": 9,
+      "by_language": {
+        "Cython": 1,
+        "Dart": 1,
+        "Python": 7
+      }
+    },
+    {
+      "date": "2026-04-20",
+      "total": 2,
+      "by_language": {
+        "Python": 2
+      }
+    },
+    {
+      "date": "2026-04-23",
+      "total": 1,
+      "by_language": {
+        "Python": 1
+      }
+    },
+    {
+      "date": "2026-09-13",
+      "total": 5,
+      "by_language": {
+        "HTML": 1,
+        "Java": 1,
+        "JavaScript": 2,
+        "Python": 1
+      }
+    },
+    {
+      "date": "2026-10-02",
+      "total": 3,
+      "by_language": {
+        "HTML": 1,
+        "Python": 2
+      }
+    },
+    {
+      "date": "2026-10-24",
+      "total": 2,
+      "by_language": {}
+    }
+  ],
+  "truncated_windows": []
+}
