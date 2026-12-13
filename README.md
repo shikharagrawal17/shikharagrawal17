@@ -19,9 +19,9 @@
 
 # 🧠 Engineering Focus & Architecture Pillars
 
-- **Agentic AI & Protocol Infrastructure** — StreamableHTTP `MCP` servers, `OAuth 2.1` + `PKCE` & `RFC 7591` Dynamic Client Registration, deterministic tool calling, search-grounded copilots (`Gemini` / `Gemma`), and context engineering.
-- **Financial Systems & Capital Markets** — Real-time exchange feed ingestion (`NSE` Capital Markets & Bhavcopy), institutional F&O analytics, transaction-level `XIRR` engines, idempotent `UPI` settlement ledgers, and high-precision decimal accounting.
-- **Systems, Cloud & Web3** — Asynchronous `ASGI` / `FastAPI` backends, containerized `Docker` deployments (`Render`, `Vercel`, `Firebase`), `Solidity` / `Ethereum` zero-fee dApps, `C` spatial indexing, and `xv6` OS internals.
+- **Distributed FX & Financial Systems** — Engineering `24x6` Foreign Exchange (`FX`) pricing & settlement pipelines across `9` global branches (`<100ms` latency, `350+` daily feeds reconciled in `<1 hr`), transaction-level `XIRR` engines, and idempotent `UPI` ledgers.
+- **Agentic AI & Protocol Infrastructure** — Architecting custom Model Context Protocol (`MCP`) servers (`StreamableHTTP`, Oracle `OPICS` & Deal Netting with parameterized safety guardrails), `OAuth 2.1` + `PKCE` & `RFC 7591` DCR gateways, `Gemini` / `Gemma` copilots, and `LSTM` MBS prepayment (`CPR`) forecasting.
+- **Cloud, Full-Stack, Web3 & Systems** — Production `Java` / `Spring Boot` & `FastAPI` microservices, `Oracle SQL` / `PostgreSQL` / `IBM MQ`, `Docker` (`GCP`, `Render`, `Vercel`, `Firebase`), `Solidity` / `Ethereum` zero-fee dApps, `C` spatial indexing, and `xv6` OS internals.
 
 ---
 
@@ -106,14 +106,17 @@
 ![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
 
 ### Frameworks, Cloud, Data & DevOps
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-121011?style=for-the-badge&logo=next.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
