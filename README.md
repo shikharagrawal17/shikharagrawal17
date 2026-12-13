@@ -25,21 +25,61 @@
 
 ---
 
-# 🚀 Selected Projects (Private & Open Source)
+# 🚀 Featured Projects
 
-| Project | Scope | Core Stack | Engineering Highlights |
-|---|---|---|---|
-| **PersonalOS MCP** | 🔒 Private | `Python` `FastAPI` `FastMCP` `OAuth 2.1` `PostgreSQL` `Kotlin` `Docker` `Render` | Unified StreamableHTTP MCP gateway for Gemini (`OAuth 2.1 + PKCE + DCR` & CLI Bearer auth), editorial web dashboard, and Android `NotificationListenerService` companion for automated UPI/SMS expense parsing, budgets, notes & habits. |
-| **ArthaNiti (`dalal_desk` / `nse-ai-copilot`)** | 🔒 Private | `TypeScript` `Next.js 16` `MCP` `Gemini` `Gemma 4` `Vercel` | Quantitative Indian equities & derivatives intelligence terminal connected to live NSE streams & Bhavcopy via MCP, featuring a 5,000+ equity screener, F&O desk, and real-time search-grounded AI copilot. |
-| [**mf-analyzer**](https://github.com/shikharagrawal17/mf-analyzer) | 🌐 Public | `JavaScript` `React` `Python` `SQLite` | Local-first Indian mutual fund & equity portfolio analyzer with encrypted CAS PDF parsing (`casparser`), Groww sync, AMFI/MFAPI + Gemini backup NAV sync, and Newton-Raphson `XIRR` computation. |
-| [**Bharat Dues (`settleup`)**](https://github.com/shikharagrawal17/settleup) | 🌐 Public | `Flutter` `Dart` `Python` `Firebase` | Real-time multi-platform shared-ledger expense tracker across Android, iOS, Web & macOS built around UPI-first settlements. |
-| [**sempII — Web3 NGO Philanthropy**](https://github.com/shikharagrawal17/sempII) | 🌐 Public | `Solidity` `Ethereum` `Truffle` `Ethers.js` `Tailwind CSS` | Decentralized, 0%-fee NGO charity platform with on-chain organization whitelisting, direct ETH smart-contract routing, immutable receipts, and community upvoting. |
-| [**open-source-agents**](https://github.com/shikharagrawal17/open-source-agents) | 🌐 Public | `AI Agents` `Tool Use` `MCP` | Curated, documented collection of practical open-source AI agents and developer automation tools across diverse agent frameworks. |
-| [**PyQuadtree**](https://github.com/shikharagrawal17/PyQuadtree) | 🌐 Public | `C` `Python C-API` `Matplotlib` | High-performance 2D quadtree spatial index written in C with Python C-extension bindings for fast radius/neighbor queries. |
-| [**PrepIt**](https://github.com/shikharagrawal17/PrepIt) | 🌐 Public | `Java` `Android` `Firebase` | Native Android interview preparation platform with MVVM networking, Material UI, Firebase Auth, and Realtime Database sync. |
-| [**Sentimental Analysis of Amazon Reviews**](https://github.com/shikharagrawal17/Sentimental-Analysis-of-Amazon-Reviews) | 🌐 Public | `Python` `NLP` `TF-IDF` `Jupyter` | NLP classification pipeline comparing stemming, TF-IDF vectorization, and ML models on large-scale review datasets. |
-| [**xv6-public**](https://github.com/shikharagrawal17/xv6-public) | 🌐 Public | `C` `Assembly` `OS Internals` | Systems programming and Unix-like kernel exploration (process scheduling, syscalls, virtual memory). |
-| [**Developer Portfolio**](https://github.com/shikharagrawal17/shikharagrawal17.github.io) | 🌐 Public | `HTML5` `CSS3` `JavaScript` | Zero-dependency responsive developer portfolio hosted on GitHub Pages. |
+<table>
+  <tr>
+    <td width="50%">
+      <img src="./projects/personal-os-mcp.svg" alt="PersonalOS MCP — StreamableHTTP MCP gateway & Android companion" width="100%" />
+    </td>
+    <td width="50%">
+      <img src="./projects/arthaniti.svg" alt="ArthaNiti — Indian Equities & F&O Intelligence Terminal" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/shikharagrawal17/mf-analyzer">
+        <img src="./projects/mf-analyzer.svg" alt="mf-analyzer — Mutual Fund & Equity XIRR Analyzer" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/shikharagrawal17/settleup">
+        <img src="./projects/bharat-dues.svg" alt="Bharat Dues — Flutter UPI Shared Ledger" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/shikharagrawal17/sempII">
+        <img src="./projects/sempii-web3.svg" alt="sempII — Decentralized Web3 NGO Philanthropy" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/shikharagrawal17/open-source-agents">
+        <img src="./projects/open-source-agents.svg" alt="open-source-agents — Curated AI Agents & Tooling" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/shikharagrawal17/PyQuadtree">
+        <img src="./projects/pyquadtree.svg" alt="PyQuadtree — C 2D Spatial Index with Python Bindings" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/shikharagrawal17/PrepIt">
+        <img src="./projects/prepit.svg" alt="PrepIt — Native Android Interview Preparation App" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <strong>More Systems &amp; Research:</strong>&nbsp;
+  <a href="https://github.com/shikharagrawal17/Sentimental-Analysis-of-Amazon-Reviews"><img src="https://img.shields.io/badge/Amazon_Review_Sentiment-NLP_%C2%B7_TF--IDF-141921?style=flat-square&logo=jupyter" alt="Amazon Review Sentiment" /></a>
+  <a href="https://github.com/shikharagrawal17/xv6-public"><img src="https://img.shields.io/badge/xv6--public-C_%C2%B7_OS_Kernel_Internals-141921?style=flat-square&logo=c" alt="xv6-public" /></a>
+  <a href="https://github.com/shikharagrawal17/shikharagrawal17.github.io"><img src="https://img.shields.io/badge/Developer_Portfolio-GitHub_Pages-141921?style=flat-square&logo=githubpages" alt="Developer Portfolio" /></a>
+</p>
 
 ---
 
