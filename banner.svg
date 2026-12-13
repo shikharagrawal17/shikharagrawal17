@@ -1,0 +1,35 @@
+<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ebe9e4" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#ff5900" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#001666" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#252a2c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="280" rx="24" fill="#252a2c"/>
+  <rect width="1200" height="280" rx="24" fill="url(#grid)"/>
+  <rect width="1200" height="280" rx="24" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="23.5" stroke="#ebe9e4" stroke-opacity="0.12"/>
+
+  <!-- Subtle corner metadata -->
+  <text x="48" y="48" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2.4">BENGALURU · INDIA</text>
+  <text x="1152" y="48" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2.4">SWE II @ WELLS FARGO</text>
+
+  <!-- Accent pill -->
+  <rect x="462" y="64" width="276" height="30" rx="15" fill="#d5e3fc" fill-opacity="0.14" stroke="#cadcfc" stroke-opacity="0.35"/>
+  <circle cx="482" cy="79" r="4" fill="#ff5900"/>
+  <text x="608" y="83" text-anchor="middle" fill="#cadcfc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="600" letter-spacing="1.6">AGENTIC AI · FINTECH · SYSTEMS</text>
+
+  <!-- Main Display Title -->
+  <text x="600" y="156" text-anchor="middle" fill="#cadcfc" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="60" letter-spacing="-1.5">Shikhar Agarwal</text>
+
+  <!-- Subtitle -->
+  <text x="600" y="198" text-anchor="middle" fill="#ebe9e4" fill-opacity="0.88" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="19" letter-spacing="0.2">Distributed Systems, Financial Infrastructure &amp; MCP Copilots</text>
+
+  <!-- Bottom Orange Accent Rule -->
+  <rect x="530" y="226" width="140" height="4" rx="2" fill="#ff5900"/>
+</svg>
