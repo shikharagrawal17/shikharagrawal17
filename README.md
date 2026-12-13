@@ -4,7 +4,7 @@
 
 # Hi, I'm Shikhar! 👋
 
-> 👨🏻‍💻 Software Engineer II at **Wells Fargo** in Bengaluru, India.<br>
+> 👨🏻‍💻 Software Engineer at **Wells Fargo** in Bengaluru, India.<br>
 > 🏗️ Building **Distributed Systems**, **Financial Infrastructure**, and **Agentic AI**.<br>
 > 🔌 Crafting **MCP (Model Context Protocol)** servers, market intelligence copilots, and personal finance automation.<br>
 > 🌐 Portfolio: [shikharagrawal17.github.io](https://shikharagrawal17.github.io/) · [LinkedIn](https://www.linkedin.com/in/shikhar-agarwal-17jan2002/) · [Email](mailto:shikharagrawal1701@gmail.com)
