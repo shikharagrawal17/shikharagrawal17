@@ -4,9 +4,9 @@
   "account_id": 88874015,
   "range": {
     "from": "2021-01-01",
-    "to": "2026-12-12"
+    "to": "2026-12-19"
   },
-  "observed_on": "2026-12-12",
+  "observed_on": "2026-12-19",
   "collected_with": "gitbonsai 0.7.0",
   "language_colors": {
     "Assembly": "#6e4c13",
@@ -17,6 +17,7 @@
     "CSS": "#663399",
     "Cython": "#fedf5b",
     "Dart": "#00b4ab",
+    "Dockerfile": "#384d54",
     "Emacs Lisp": "#c065db",
     "Go Template": "#00add8",
     "HTML": "#e34c26",
@@ -159,24 +160,44 @@
       "date": "2026-09-13",
       "total": 5,
       "by_language": {
+        "C": 1,
         "HTML": 1,
         "Java": 1,
-        "JavaScript": 2,
-        "Python": 1
+        "JavaScript": 2
       }
     },
     {
       "date": "2026-10-02",
       "total": 3,
       "by_language": {
-        "HTML": 1,
-        "Python": 2
+        "Python": 3
       }
     },
     {
       "date": "2026-10-24",
       "total": 2,
       "by_language": {}
+    },
+    {
+      "date": "2026-12-13",
+      "total": 19,
+      "by_language": {
+        "CSS": 1,
+        "HTML": 7,
+        "Kotlin": 4,
+        "Python": 5,
+        "Swift": 2
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "total": 18,
+      "by_language": {
+        "HTML": 3,
+        "Kotlin": 6,
+        "Python": 7,
+        "Swift": 2
+      }
     }
   ],
   "truncated_windows": []
