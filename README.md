@@ -2,38 +2,75 @@
   <img src="./banner.gif" alt="Shikhar Agarwal — Distributed Systems, Financial Infrastructure & Agentic AI" width="100%" />
 </p>
 
-# Hi, I'm Shikhar Agarwal 👋
+<h1 align="center">Shikhar Agarwal &nbsp;|&nbsp; शिखर अग्रवाल</h1>
 
-> 👨🏻‍💻 **Software Engineer @ Wells Fargo** (Bengaluru, India) building resilient **Distributed Systems**, **Financial Infrastructure**, and **Agentic AI**.<br>
-> 🔌 Architecting **Model Context Protocol (MCP)** servers, **OAuth 2.1** agent gateways, real-time equity/derivatives intelligence terminals, and privacy-first personal finance automation.<br>
-> ⚡ Shipping end-to-end across cloud microservices, high-precision ledgers, cross-platform mobile, Web3 smart contracts, and low-level C/systems.<br>
-> 🌐 [Portfolio](https://shikharagrawal17.github.io/) · [LinkedIn](https://www.linkedin.com/in/shikhar-agarwal-17jan2002/) · [Email](mailto:shikharagrawal1701@gmail.com)
+<p align="center">
+  <b>Software Engineer</b> at <a href="https://www.wellsfargo.com/">Wells Fargo</a> · Bengaluru, India 🇮🇳<br/>
+  Distributed Systems · Financial Infrastructure · Agentic AI &amp; MCP
+</p>
 
-<p align="left">
+<p align="center">
+  <sub><b>उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः</b> &nbsp;•&nbsp; <i>शिखरात् शिखरम्</i></sub><br/>
+  कोड, कॉफ़ी, और कम से कम latency ☕⚡ &nbsp;¯\_(ツ)_/¯
+</p>
+
+<p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF5900&width=540&lines=Distributed+Systems+%26+Financial+Infrastructure+%F0%9F%8F%A6;Agentic+AI+%26+StreamableHTTP+MCP+Servers+%F0%9F%A4%96;Equities+Quant+Terminals+%26+Real-Time+Feeds+%F0%9F%93%88;Web3+Smart+Contracts%2C+Mobile+%26+Cloud+CI%2FCD+%E2%9A%A1" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF5900&center=true&vCenter=true&width=580&lines=Distributed+Systems+%26+Financial+Infrastructure+%F0%9F%8F%A6;Agentic+AI+%26+StreamableHTTP+MCP+Servers+%F0%9F%A4%96;Equities+Quant+Terminals+%26+Real-Time+Feeds+%F0%9F%93%88;Web3+Smart+Contracts%2C+Mobile+%26+Cloud+CI%2FCD+%E2%9A%A1" alt="Typing SVG" />
   </a>
 </p>
 
+### Find me around the web 🌎
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/shikhar-agarwal-17jan2002/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:shikharagarwal1701@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://shikharagrawal17.github.io/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/shikharagrawal17"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://dalaldesk.vercel.app"><img src="https://img.shields.io/badge/ArthaNiti_Live-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="ArthaNiti Live" /></a>
+</p>
+
+> या फिर बस **"ShikharOS"** को ping कर दो — 99.9% uptime है, रिप्लाई मिल ही जाएगा।
+
 ---
 
-# 🧠 Engineering Focus & Architecture Pillars
+## परिचय &nbsp;|&nbsp; About 📝
 
-- **Distributed FX & Financial Systems** — Engineering `24x6` Foreign Exchange (`FX`) pricing & settlement pipelines across `9` global branches (`<100ms` latency, `350+` daily feeds reconciled in `<1 hr`), transaction-level `XIRR` engines, and idempotent `UPI` ledgers.
+- **Distributed FX & Financial Systems** — Engineering `24x6` Foreign Exchange (`FX`) pricing & settlement pipelines across `9` global branches (`<100ms` latency, `350–400` daily feeds reconciled in `<1 hr`), transaction-level `XIRR` engines, and idempotent `UPI` ledgers.
 - **Agentic AI & Protocol Infrastructure** — Architecting custom Model Context Protocol (`MCP`) servers (`StreamableHTTP`, Oracle `OPICS` & Deal Netting with parameterized safety guardrails), `OAuth 2.1` + `PKCE` & `RFC 7591` DCR gateways, `Gemini` / `Gemma` copilots, and `LSTM` MBS prepayment (`CPR`) forecasting.
-- **Cloud, Full-Stack, Web3 & Systems** — Production `Java` / `Spring Boot` & `FastAPI` microservices, `Oracle SQL` / `PostgreSQL` / `IBM MQ`, `Docker` (`GCP`, `Render`, `Vercel`, `Firebase`), `Solidity` / `Ethereum` zero-fee dApps, `C` spatial indexing, and `xv6` OS internals.
+- **Cloud, Full-Stack, Web3 & Systems** — Production `Java` / `Spring Boot` & `FastAPI` microservices, `Angular` / `React` / `Next.js` web platforms, `Oracle SQL` / `PostgreSQL` / `IBM MQ`, `Docker`, `Solidity` dApps, `C` spatial indexing, and `xv6` OS internals.
 
 ---
 
-# 🚀 Featured Projects
+## अनुभव &nbsp;|&nbsp; Experience 💼
+
+1. ### Software Engineer — FX Technology & Data Engineering at Wells Fargo
+   *Aug 2024 – Present · Bengaluru, India*
+   - Building `24x6` trade-lifecycle, deal netting, and End-of-Day orchestration microservices (`Java` / `Spring Boot`, `IBM MQ`) sustaining `99.9%` uptime and `<100ms` latency across `9` global branches.
+   - Shipped internal web platforms (`NGDC` observability dashboard across `363` apps, `FXDMT`), production **MCP servers** + guarded NL-to-SQL service, and `350–400` daily ingestion pipelines on Linux (weeks → `<1 hr`).
+
+2. ### Software Engineering Intern — Financial Risk Analytics at Wells Fargo
+   *May 2023 – Jul 2023 · Bengaluru, India*
+   - Engineered `PyTorch` **LSTM** time-series pipelines predicting Mortgage-Backed Securities (`MBS`) prepayment speeds (`CPR`) and authored TDD-tested REST APIs (`pytest`, `JUnit`).
+
+3. ### B.Tech in Computer Engineering — COEP Technological University, Pune
+   *2020 – 2024 · CGPA `8.51 / 10` · MHT-CET State Rank `55 / 200,000+` · CFA Level I Candidate*
+
+---
+
+## Featured Projects 🚀
 
 <table>
   <tr>
     <td width="50%">
-      <img src="./projects/personal-os-mcp.svg" alt="PersonalOS MCP — StreamableHTTP MCP gateway & Android companion" width="100%" />
+      <a href="https://github.com/shikharagrawal17/personal-os-mcp">
+        <img src="./projects/personal-os-mcp.svg" alt="PersonalOS MCP — StreamableHTTP MCP gateway & cross-device ecosystem" width="100%" />
+      </a>
     </td>
     <td width="50%">
-      <img src="./projects/arthaniti.svg" alt="ArthaNiti — Indian Equities & F&O Intelligence Terminal" width="100%" />
+      <a href="https://dalaldesk.vercel.app">
+        <img src="./projects/arthaniti.svg" alt="ArthaNiti — Indian Equities & F&O Intelligence Terminal" width="100%" />
+      </a>
     </td>
   </tr>
   <tr>
@@ -83,7 +120,7 @@
 
 ---
 
-# 💻 Tech Stack & Infrastructure
+## Tech Stack & Infrastructure 💻
 
 ### AI, Agents & Quantitative Engineering
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
@@ -105,6 +142,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -120,6 +158,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-121011?style=for-the-badge&logo=next.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
@@ -146,7 +185,7 @@
 
 ---
 
-# 🌱 Git Bonsai
+## Git Bonsai 🌱
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./bonsai/bonsai-dark.svg" />
@@ -157,8 +196,23 @@
 
 ---
 
-# 📊 GitHub Stats
+## GitHub Stats 📊
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shikharagrawal17&theme=rose_pine" alt="Shikhar's GitHub Stats" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=shikharagrawal17&theme=rose_pine&utcOffset=5.5" alt="Shikhar's Productive Time" />
+</p>
+
+---
+
+## संपर्क &nbsp;|&nbsp; Connect
+
+Always open to chatting about **distributed systems**, **fintech infrastructure**, **MCP / agentic AI**, or building something meaningful for Bharat.
+
+- **Email:** [shikharagarwal1701@gmail.com](mailto:shikharagarwal1701@gmail.com)
+- **LinkedIn:** [linkedin.com/in/shikhar-agarwal-17jan2002](https://www.linkedin.com/in/shikhar-agarwal-17jan2002/)
+- **Portfolio:** [shikharagrawal17.github.io](https://shikharagrawal17.github.io/)
+
+<p align="center">
+  <b>ज़्यादा कुछ नहीं, बस साफ़ कोड और ईमानदार मेहनत</b> — <i>It ain't much, but it's honest work.</i><br/>
+  <sub>निर्मितम् शिखरेण • Bengaluru, India 🇮🇳</sub>
 </p>
