@@ -85,48 +85,80 @@
   <tr>
     <td width="50%">
       <a href="https://github.com/shikharagrawal17/personal-os-mcp">
-        <img src="./projects/personal-os-mcp.svg" alt="PersonalOS MCP — StreamableHTTP MCP gateway & cross-device ecosystem" width="100%" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./projects/personal-os-mcp.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./projects/personal-os-mcp-light.svg" />
+          <img src="./projects/personal-os-mcp.svg" alt="ShikharOS (PersonalOS MCP) — 42-tool StreamableHTTP MCP gateway &amp; cross-device ecosystem" width="100%" />
+        </picture>
       </a>
     </td>
     <td width="50%">
       <a href="https://dalaldesk.vercel.app">
-        <img src="./projects/arthaniti.svg" alt="ArthaNiti — Indian Equities & F&O Intelligence Terminal" width="100%" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./projects/arthaniti.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./projects/arthaniti-light.svg" />
+          <img src="./projects/arthaniti.svg" alt="ArthaNiti — Indian Equities &amp; F&amp;O Intelligence Terminal" width="100%" />
+        </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%">
       <a href="https://github.com/shikharagrawal17/mf-analyzer">
-        <img src="./projects/mf-analyzer.svg" alt="mf-analyzer — Mutual Fund & Equity XIRR Analyzer" width="100%" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./projects/mf-analyzer.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./projects/mf-analyzer-light.svg" />
+          <img src="./projects/mf-analyzer.svg" alt="mf-analyzer — Mutual Fund &amp; Equity XIRR Analyzer" width="100%" />
+        </picture>
       </a>
     </td>
     <td width="50%">
       <a href="https://github.com/shikharagrawal17/settleup">
-        <img src="./projects/bharat-dues.svg" alt="Bharat Dues — Flutter UPI Shared Ledger" width="100%" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./projects/bharat-dues.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./projects/bharat-dues-light.svg" />
+          <img src="./projects/bharat-dues.svg" alt="Bharat Dues — Flutter UPI Shared Ledger" width="100%" />
+        </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%">
       <a href="https://github.com/shikharagrawal17/sempII">
-        <img src="./projects/sempii-web3.svg" alt="sempII — Decentralized Web3 NGO Philanthropy" width="100%" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./projects/sempii-web3.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./projects/sempii-web3-light.svg" />
+          <img src="./projects/sempii-web3.svg" alt="sempII — Decentralized Web3 NGO Philanthropy" width="100%" />
+        </picture>
       </a>
     </td>
     <td width="50%">
       <a href="https://github.com/shikharagrawal17/open-source-agents">
-        <img src="./projects/open-source-agents.svg" alt="open-source-agents — Curated AI Agents & Tooling" width="100%" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./projects/open-source-agents.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./projects/open-source-agents-light.svg" />
+          <img src="./projects/open-source-agents.svg" alt="open-source-agents — Curated AI Agents &amp; Tooling" width="100%" />
+        </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%">
       <a href="https://github.com/shikharagrawal17/PyQuadtree">
-        <img src="./projects/pyquadtree.svg" alt="PyQuadtree — C 2D Spatial Index with Python Bindings" width="100%" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./projects/pyquadtree.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./projects/pyquadtree-light.svg" />
+          <img src="./projects/pyquadtree.svg" alt="PyQuadtree — C 2D Spatial Index with Python Bindings" width="100%" />
+        </picture>
       </a>
     </td>
     <td width="50%">
       <a href="https://github.com/shikharagrawal17/PrepIt">
-        <img src="./projects/prepit.svg" alt="PrepIt — Native Android Interview Preparation App" width="100%" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./projects/prepit.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./projects/prepit-light.svg" />
+          <img src="./projects/prepit.svg" alt="PrepIt — Native Android Interview Preparation App" width="100%" />
+        </picture>
       </a>
     </td>
   </tr>
@@ -236,8 +268,14 @@
 ## GitHub Stats 📊
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shikharagrawal17&theme=rose_pine" alt="Shikhar's GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shikharagrawal17&theme=rose_pine" alt="Top Languages by Repo" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=shikharagrawal17&theme=rose_pine&utcOffset=5.5" alt="Shikhar's Productive Time" />
 </p>
+
+## Latest Activity ⚡
+<!-- RECENT_ACTIVITY:START -->
+- <sub>Auto-updated daily via GitHub Actions.</sub>
+<!-- RECENT_ACTIVITY:END -->
 
 ---
 

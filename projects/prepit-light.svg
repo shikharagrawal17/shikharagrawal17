@@ -1,0 +1,19 @@
+<svg width="560" height="212" viewBox="0 0 560 212" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="559" height="211" rx="16" fill="#ffffff" stroke="#d0d7de"/>
+  <rect x="26" y="20" width="36" height="3" rx="1.5" fill="#0f172a"/>
+  <text x="26" y="42" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4">MOBILE · ANDROID</text>
+  <rect x="429.5" y="24" width="104.5" height="22" rx="11" fill="#dafbe1" stroke="#1a7f37" stroke-opacity="0.45"/>
+  <text x="481.75" y="39" text-anchor="middle" fill="#1a7f37" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.8">OPEN SOURCE</text>
+  <text x="26" y="72" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.3">PrepIt ↗</text>
+  <text x="26" y="98" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5">Native Java Android interview preparation platform with</text>
+  <text x="26" y="118" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5">Material UI, MVVM-style networking, Firebase Auth, and</text>
+  <text x="26" y="138" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5">Realtime Database sync.</text>
+  <rect x="26.0" y="164" width="48.8" height="24" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="50.4" y="180" text-anchor="middle" fill="#24292f" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Java</text>
+  <rect x="82.8" y="164" width="70.4" height="24" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="118.0" y="180" text-anchor="middle" fill="#24292f" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Android</text>
+  <rect x="161.2" y="164" width="48.8" height="24" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="185.6" y="180" text-anchor="middle" fill="#24292f" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">MVVM</text>
+  <rect x="218.0" y="164" width="77.6" height="24" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="256.8" y="180" text-anchor="middle" fill="#24292f" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Firebase</text>
+</svg>
