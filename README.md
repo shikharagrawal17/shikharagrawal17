@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <sub><b>उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः</b> &nbsp;•&nbsp; <i>शिखरात् शिखरम्</i></sub><br/>
-  कोड, कॉफ़ी, और कम से कम latency ☕⚡ &nbsp;¯\_(ツ)_/¯
+  <b>उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः</b> &nbsp;•&nbsp; <b>शिखरात् शिखरम्</b><br/>
+  कोड, कॉफ़ी, और कम से कम latency ☕⚡ &nbsp;&nbsp;¯\_(ツ)_/¯
 </p>
 
 <p align="center">
@@ -29,8 +29,6 @@
   <a href="https://github.com/shikharagrawal17"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://dalaldesk.vercel.app"><img src="https://img.shields.io/badge/ArthaNiti_Live-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="ArthaNiti Live" /></a>
 </p>
-
-> या फिर बस **"ShikharOS"** को ping कर दो — 99.9% uptime है, रिप्लाई मिल ही जाएगा।
 
 ---
 
