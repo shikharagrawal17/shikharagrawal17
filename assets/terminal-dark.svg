@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 245" width="840" height="245" role="img" aria-label="ShikharOS terminal profile summary">
+  <rect x="1" y="1" width="838" height="243" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1.2" />
+  <!-- macOS title bar -->
+  <path d="M 1 13 Q 1 1 13 1 L 827 1 Q 839 1 839 13 L 839 34 L 1 34 Z" fill="#161B22" />
+  <line x1="1" y1="34" x2="839" y2="34" stroke="#30363D" stroke-width="1" />
+  <circle cx="22" cy="18" r="5.5" fill="#FF5F56" />
+  <circle cx="40" cy="18" r="5.5" fill="#FFBD2E" />
+  <circle cx="58" cy="18" r="5.5" fill="#27C93F" />
+  <text x="420" y="22" text-anchor="middle" fill="#8B949E" font-family="'SF Mono', 'Fira Code', Menlo, monospace" font-size="12">shikhar@ShikharOS — zsh</text>
+
+  <!-- Terminal lines -->
+  <g font-family="'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="13.5">
+    <text x="26" y="64" fill="#FF7A18">❯</text>
+    <text x="44" y="64" fill="#79C0FF">whoami</text>
+    <text x="26" y="86" fill="#E6EDF3">Shikhar Agarwal  ·  Software Engineer @ Wells Fargo (Bengaluru, IN)</text>
+
+    <text x="26" y="114" fill="#FF7A18">❯</text>
+    <text x="44" y="114" fill="#79C0FF">cat ./focus.json</text>
+    <text x="26" y="136" fill="#E6EDF3">{ "systems": "24x6 FX · &lt;100ms · 99.9% uptime", "ai": "MCP · OAuth 2.1 · LLMs" }</text>
+
+    <text x="26" y="164" fill="#FF7A18">❯</text>
+    <text x="44" y="164" fill="#79C0FF">ls ./shipping</text>
+    <text x="26" y="186" fill="#A5D6FF">personal-os-mcp/   arthaniti/   mf-analyzer/   bharat-dues/   pyquadtree/</text>
+
+    <text x="26" y="216" fill="#FF7A18">❯</text>
+    <text x="44" y="216" fill="#79C0FF">echo $MOTTO</text>
+    <text x="150" y="216" fill="#FFB74D">"Craft over noise — शिखरात् शिखरम्"</text>
+    <rect x="470" y="203" width="8" height="16" fill="#FF7A18" opacity="0.9">
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite" />
+    </rect>
+  </g>
+</svg>

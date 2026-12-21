@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 120" width="840" height="120" role="img" aria-label="उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः — शिखरात् शिखरम्">
+  <defs>
+    <linearGradient id="saffronDeep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A3412" />
+      <stop offset="50%" stop-color="#EA580C" />
+      <stop offset="100%" stop-color="#9A3412" />
+    </linearGradient>
+    <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBF5" />
+      <stop offset="50%" stop-color="#FFF7ED" />
+      <stop offset="100%" stop-color="#FFFBF5" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="838" height="118" rx="14" fill="url(#bgLight)" stroke="#FED7AA" stroke-width="1.2" />
+  <line x1="110" y1="22" x2="730" y2="22" stroke="#EA580C" stroke-opacity="0.28" stroke-width="1" />
+  <line x1="110" y1="98" x2="730" y2="98" stroke="#EA580C" stroke-opacity="0.28" stroke-width="1" />
+  <text x="420" y="56" text-anchor="middle" fill="url(#saffronDeep)"
+        font-family="'Noto Serif Devanagari', 'Kohinoor Devanagari', 'Devanagari Sangam MN', 'Nirmala UI', 'Mangal', Georgia, serif"
+        font-size="27" font-weight="600" letter-spacing="0.4">
+    उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः
+  </text>
+  <text x="420" y="85" text-anchor="middle" fill="#4B5563"
+        font-family="'Noto Serif Devanagari', 'Kohinoor Devanagari', 'Devanagari Sangam MN', 'Nirmala UI', 'SF Mono', 'Fira Code', sans-serif"
+        font-size="14.5" font-weight="500" letter-spacing="1.2">
+    शिखरात् शिखरम्  •  कोड, कॉफ़ी, और कम से कम latency
+  </text>
+</svg>

@@ -10,8 +10,11 @@
 </p>
 
 <p align="center">
-  <b>उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः</b> &nbsp;•&nbsp; <b>शिखरात् शिखरम्</b><br/>
-  कोड, कॉफ़ी, और कम से कम latency ☕⚡ &nbsp;&nbsp;¯\_(ツ)_/¯
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sanskrit-motto-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sanskrit-motto-light.svg" />
+    <img alt="उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः • शिखरात् शिखरम्" src="./assets/sanskrit-motto-light.svg" width="88%" />
+  </picture>
 </p>
 
 <p align="center">
@@ -20,14 +23,34 @@
   </a>
 </p>
 
-### Find me around the web 🌎
+<h3 align="center">Find me around the web 🌎</h3>
 
-<p align="left">
+<p align="center">
   <a href="https://www.linkedin.com/in/shikhar-agarwal-17jan2002/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:shikharagarwal1701@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://shikharagrawal17.github.io/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/shikharagrawal17"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://dalaldesk.vercel.app"><img src="https://img.shields.io/badge/ArthaNiti_Live-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="ArthaNiti Live" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=shikharagrawal17&label=Profile%20Views&color=FF6B00&style=flat-square" alt="Profile Views" />
+  &nbsp;
+  <a href="https://github.com/shikharagrawal17/personal-os-mcp"><img src="https://img.shields.io/badge/PersonalOS_MCP-42_Tools_Live-FF5900?style=flat-square&logo=github&logoColor=white" alt="PersonalOS MCP" /></a>
+  &nbsp;
+  <a href="https://personal-os-mcp-u6lw.onrender.com"><img src="https://img.shields.io/website?url=https%3A%2F%2Fpersonal-os-mcp-u6lw.onrender.com%2Fhealth&label=Render%20API&style=flat-square&up_color=10B981&down_color=EF4444" alt="Render API Status" /></a>
+  &nbsp;
+  <a href="https://dalaldesk.vercel.app"><img src="https://img.shields.io/website?url=https%3A%2F%2Fdalaldesk.vercel.app&label=ArthaNiti&style=flat-square&up_color=0F766E&down_color=EF4444" alt="ArthaNiti Status" /></a>
+</p>
+
+---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg" />
+    <img alt="ShikharOS terminal profile card" src="./assets/terminal-light.svg" width="92%" />
+  </picture>
 </p>
 
 ---
@@ -120,6 +143,9 @@
 
 ## Tech Stack & Infrastructure 💻
 
+<details>
+<summary><b>Click to expand full tech stack (45+ tools across AI, Backend, Cloud, Mobile &amp; Web3)</b></summary>
+
 ### AI, Agents & Quantitative Engineering
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Gemma](https://img.shields.io/badge/Gemma%204-8B5CF6?style=for-the-badge&logo=google&logoColor=white)
@@ -180,6 +206,19 @@
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+
+</details>
+
+---
+
+## Contribution Snake 🐍
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shikharagrawal17/shikharagrawal17/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shikharagrawal17/shikharagrawal17/output/github-snake.svg" />
+    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/shikharagrawal17/shikharagrawal17/output/github-snake.svg" width="100%" />
+  </picture>
+</p>
 
 ---
 
