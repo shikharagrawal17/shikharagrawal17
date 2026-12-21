@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.gif" alt="Shikhar Agarwal — Distributed Systems, Financial Infrastructure & Agentic AI" width="100%" />
+  <img src="./banner.gif?v=3" alt="Shikhar Agarwal — Distributed Systems, Financial Infrastructure & Agentic AI" width="100%" />
 </p>
 
 <h1 align="center">Shikhar Agarwal &nbsp;|&nbsp; शिखर अग्रवाल</h1>
