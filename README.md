@@ -30,7 +30,7 @@
   <a href="mailto:shikharagarwal1701@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://shikharagrawal17.github.io/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/shikharagrawal17"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://dalaldesk.vercel.app"><img src="https://img.shields.io/badge/ArthaNiti_Live-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="ArthaNiti Live" /></a>
+  <a href="https://artha-niti.vercel.app"><img src="https://img.shields.io/badge/ArthaNiti_Live-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="ArthaNiti Live" /></a>
 </p>
 
 <p align="center">
@@ -40,7 +40,7 @@
   &nbsp;
   <a href="https://personal-os-mcp-u6lw.onrender.com"><img src="https://img.shields.io/website?url=https%3A%2F%2Fpersonal-os-mcp-u6lw.onrender.com%2Fhealth&label=Render%20API&style=flat-square&up_color=10B981&down_color=EF4444" alt="Render API Status" /></a>
   &nbsp;
-  <a href="https://dalaldesk.vercel.app"><img src="https://img.shields.io/website?url=https%3A%2F%2Fdalaldesk.vercel.app&label=ArthaNiti&style=flat-square&up_color=0F766E&down_color=EF4444" alt="ArthaNiti Status" /></a>
+  <a href="https://artha-niti.vercel.app"><img src="https://img.shields.io/website?url=https%3A%2F%2Fartha-niti.vercel.app&label=ArthaNiti&style=flat-square&up_color=0F766E&down_color=EF4444" alt="ArthaNiti Status" /></a>
 </p>
 
 ---
@@ -93,7 +93,7 @@
       </a>
     </td>
     <td width="50%">
-      <a href="https://dalaldesk.vercel.app">
+      <a href="https://artha-niti.vercel.app">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./projects/arthaniti.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./projects/arthaniti-light.svg" />
