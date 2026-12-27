@@ -4,9 +4,9 @@
   "account_id": 88874015,
   "range": {
     "from": "2021-01-01",
-    "to": "2026-12-19"
+    "to": "2026-12-26"
   },
-  "observed_on": "2026-12-19",
+  "observed_on": "2026-12-26",
   "collected_with": "gitbonsai 0.7.0",
   "language_colors": {
     "Assembly": "#6e4c13",
@@ -183,9 +183,9 @@
       "total": 19,
       "by_language": {
         "CSS": 1,
-        "HTML": 7,
+        "HTML": 4,
         "Kotlin": 4,
-        "Python": 5,
+        "Python": 8,
         "Swift": 2
       }
     },
